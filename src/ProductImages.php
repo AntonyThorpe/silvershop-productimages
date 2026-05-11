@@ -63,9 +63,9 @@ class ProductImages extends Extension
         $arrayList = ArrayList::create(
             $this->getOwner()->AdditionalImages()->sort('SortOrder')->toArray()
         );
-        $main = $this->getOwner()->Image();
-        if ($main->exists()) {
-                $arrayList->unshift($main);
+        $image = $this->getOwner()->Image();
+        if ($image->exists()) {
+            $arrayList->unshift($image);
         }
 
         return $arrayList;
