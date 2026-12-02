@@ -8,16 +8,15 @@
         "multiple images",
         "extended images"
     ],
-    "minimum-stability": "dev",
-    "prefer-stable": true,
     "require": {
-        "php": "^8.3",
         "bummzack/sortablefile": "^3",
         "silvershop/core": "^6",
         "silverstripe/vendor-plugin": "^3"
     },
     "require-dev": {
-        "cambis/silverstan": "^2.1.9"
+        "cambis/silverstan": "^2.1.9",
+        "phpstan/phpstan": "2.2.5",
+        "squizlabs/php_codesniffer": "^3.7.2"
     },
     "autoload": {
         "psr-4": {
@@ -25,12 +24,11 @@
         }
     },
     "extra": {
-        "branch-alias": {
-            "dev-master": "4.*-dev"
-        },
         "expose": [
             "client"
         ]
     },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
     "license": "MIT"
 }

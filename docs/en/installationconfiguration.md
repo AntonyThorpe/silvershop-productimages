@@ -18,9 +18,4 @@ SilverShop\Extension\ProductImageExtension:
 
 ## Templates
 * In your `{theme}/templates/SilverShop/Page/Layout/Product.ss` file remove the image related code and replace with `<% include ProductImages %>`.
-```HTML
-<div class="productDetails">
-    <% include ProductImages %>
-    <% if $InternalItemID %>
-```
 * Copy `vendor/antonythorpe/silvershop-productimages/templates/includes/ProductImages.ss` to your `{theme}/templates/includes/ProductImages.ss` to adjust as needed.
